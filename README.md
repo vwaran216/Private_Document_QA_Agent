@@ -140,3 +140,15 @@ AI / ML and Data Analytics Enthusiast
 ## 📌 Project Status
 
 Version 3 – Local AI-powered document intelligence.
+
+---
+
+## Recruiter / ATS Summary
+
+**Role alignment:** Data Analyst, AI/ML Project Developer, Generative AI Developer (project-based).
+
+**Skills demonstrated:** Python, Streamlit, LangChain, Retrieval-Augmented Generation (RAG), Ollama, ChromaDB, vector databases, document embeddings, PDF processing, semantic search and local LLM application development.
+
+**Project status:** Source code, requirements and screenshots are included in this repository. This is a portfolio project, not a production deployment claim.
+
+**Author:** Vigneswaran ([@vwaran216](https://github.com/vwaran216))
